@@ -1,0 +1,1 @@
+This report outlines the full workflow for preparing and classifying the “Training-data-2025.csv” dataset. It covers data cleaning, preprocessing, and evaluation of k‑NN, Naïve Bayes, and Decision Tree models to determine the most effective classifier for detecting malicious network activity.
